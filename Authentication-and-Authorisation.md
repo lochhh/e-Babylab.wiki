@@ -4,12 +4,13 @@ Hence, a site administrator's "capabilities" include:
 
 * adding groups (e.g., for different research labs),
 * assigning group permissions,
-![Add group](https://i.ibb.co/b6zVrvG/2group.png)
+![Add group](https://i.ibb.co/tbLVZmg/2addgroup.png)
 * adding users,
-![Add user](https://i.ibb.co/NC1vqxZ/2adduser.png)
+![Add user](https://i.ibb.co/Sr4XF7Q/2adduser.png)
 * assigning users to groups, and
-* assigning user permissions, including the role as a site administrator
-![Assign permissions](https://i.ibb.co/djDXbT2/2user.png)
+* assigning user permissions, including the permission to login to e-Babylab (i.e., staff status)
+![Assign permissions](https://i.ibb.co/qJxXV5P/2userpermissions.png)
 
-A user belonging to a group or multiple groups automatically gets all permissions granted to their group(s) and has
-access to all experiments shared within the group(s), including the participant data and results.
+By default, an administrator (i.e., user with superuser status) has all permissions needed to perform particular functions within e-Babylab (e.g., adding a user, changing an experiment, assigning permissions) without explicitly assigning them. A normal user, on the other hand, does not have any permissions, but instead requires permissions to be assigned by another user who has the permission to do so (e.g., an administrator). Permissions for a normal user should include everything under the _experiments_ module (see screenshot above). 
+
+An experiment, including its participant data and results, can be made accessible to other users through groups. For instance, a group can be created for a particular research group or laboratory and an experiment can be shared among all users belonging to this group. As permissions can be assigned on a group-level, groups can also be used to more efficiently manage access rights by assigning users to groups. In other words, a user need not be directly assigned permissions, but rather acquire them through their assigned group(s).

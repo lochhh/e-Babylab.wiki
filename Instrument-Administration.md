@@ -1,9 +1,9 @@
 e-Babylab provides the option to administer short-form versions of the MacArthur–Bates Communicative Development Inventories (CDIs) as a part of each study. CDIs (termed _Instruments_ in e-Babylab) are administered via item response theory and CDI estimates are computed based on prior CDI data (retrieved from [Wordbank](http://wordbank.stanford.edu/)) from children with matching key demographics ([Chai et al., 2020](https://doi.org/10.1044/2020_JSLHR-20-00361); [Mayor & Mani, 2019](https://doi.org/10.3758/s13428-018-1146-0)).
 
-The CDI instruments a user has access to (i.e. has permission to change or delete), are shown in the Instruments Admin.
+The CDI instruments a user has access to (i.e. has permission to change or delete), are shown in the Instrument Admin.
 
-*Instruments Admin*
-![Instruments Admin](https://i.ibb.co/nrY6pWC/3instrumentadmin.png)
+*Instrument Admin*
+![Instrument Admin](https://i.ibb.co/nrY6pWC/3instrumentadmin.png)
 
 To add an Instrument, a user will need to:
 1. download the R script provided

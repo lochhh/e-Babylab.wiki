@@ -7,6 +7,7 @@
 * [Experiment Setup](https://github.com/lochhh/e-Babylab/wiki/Experiment-Setup)
     * [General Settings](https://github.com/lochhh/e-Babylab/wiki/Experiment-Setup#general-settings)
     * [HTML Templates](https://github.com/lochhh/e-Babylab/wiki/Experiment-Setup#html-templates)
+    * [CDI Administration](https://github.com/lochhh/e-Babylab/wiki/Experiment-Setup#cdi-administration)
     * [Consent Form](https://github.com/lochhh/e-Babylab/wiki/Experiment-Setup#consent-form)
     * [Participant Form](https://github.com/lochhh/e-Babylab/wiki/Experiment-Setup#participant-form)
     * [Experimental Task](https://github.com/lochhh/e-Babylab/wiki/Experiment-Setup#experimental-task)

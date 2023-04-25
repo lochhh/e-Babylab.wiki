@@ -68,7 +68,7 @@ The "Demographic Information" section allows users to add items to the participa
   * **drop-down list**: options must be specified in choices as a comma-separated list
   * **checkboxes**: options must be specified in choices as a comma-separated list
   * **number range**: requires min and max allowed values to be specified in choices as a comma-separated list and min must precede max in this list; appears on the participant form as an integer field but checks that the response falls within the specified range
-  * **age**: must be included and marked as a required question for experiments that administer CDIs; see also description for "number range"
+  * **age (months)**: requires min and max allowed values to be specified in choices as a comma-separated list and min must precede max in this list; must be included and marked as a required question for experiments that administer CDIs; appears on the participant form as a Date field with an automatic check that ensures the participant falls within the required age range
   * **sex**: must be included and marked as a required question for experiments that administer CDIs; requires female and male values to be specified in choices as a comma-separated list and female must precede male in this list; see also description for "radio buttons"
 * **Position** fields determine the order in which the form fields or questions appear on the participant form and are automatically updated. Items can be reordered using drag and drop as well.
 

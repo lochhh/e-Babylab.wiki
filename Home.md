@@ -16,7 +16,7 @@ Lo, C.H., Hermes, J., Kartushina, N. et al. e-Babylab: An open-source browser-ba
 [![SITE TOUR](http://img.youtube.com/vi/hvQJXAH_utE/0.jpg)](https://www.youtube.com/watch?v=hvQJXAH_utE "e-Babylab admin site tour")
 
 ### Setting up a simple 2-AFC experiment
-[![SITE TOUR](http://img.youtube.com/vi/niVVAFwK5c8/0.jpg)](https://www.youtube.com/watch?v=niVVAFwK5c8 "2-AFC experiment demo")
+[![SITE TOUR](http://img.youtube.com/vi/lbl0-TJNQZk/0.jpg)](https://www.youtube.com/watch?v=lbl0-TJNQZk "2-AFC experiment demo")
 
 ### Setting up a short-form MacArthur-Bates CDI experiment
 [![SITE TOUR](http://img.youtube.com/vi/-bTsAWzcnZ4/0.jpg)](https://www.youtube.com/watch?v=-bTsAWzcnZ4 "CDI experiment demo")

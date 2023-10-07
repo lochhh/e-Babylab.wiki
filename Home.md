@@ -21,4 +21,5 @@ Lo, C.H., Hermes, J., Kartushina, N. et al. e-Babylab: An open-source browser-ba
 ### Setting up a short-form MacArthur-Bates CDI experiment
 [![SITE TOUR](http://img.youtube.com/vi/-bTsAWzcnZ4/0.jpg)](https://www.youtube.com/watch?v=-bTsAWzcnZ4 "CDI experiment demo")
 
-
+### Configuring video recording for an experiment
+[![SITE TOUR](http://img.youtube.com/vi/JdhtEQ7yznM/0.jpg)](https://www.youtube.com/watch?v=JdhtEQ7yznM "Webcam recording experiment demo")

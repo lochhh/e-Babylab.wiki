@@ -22,4 +22,4 @@ Lo, C.H., Hermes, J., Kartushina, N. et al. e-Babylab: An open-source browser-ba
 [![SITE TOUR](http://img.youtube.com/vi/-bTsAWzcnZ4/0.jpg)](https://www.youtube.com/watch?v=-bTsAWzcnZ4 "CDI experiment demo")
 
 ### Configuring video recording for an experiment
-[![SITE TOUR](http://img.youtube.com/vi/JdhtEQ7yznM/0.jpg)](https://www.youtube.com/watch?v=JdhtEQ7yznM "Webcam recording experiment demo")
+[![SITE TOUR](http://img.youtube.com/vi/3hDC0EgQS7c/0.jpg)](https://www.youtube.com/watch?v=3hDC0EgQS7c "Webcam recording experiment demo")

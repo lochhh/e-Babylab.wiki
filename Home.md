@@ -23,3 +23,7 @@ Lo, C.H., Hermes, J., Kartushina, N. et al. e-Babylab: An open-source browser-ba
 
 ### Configuring video recording for an experiment
 [![SITE TOUR](http://img.youtube.com/vi/3hDC0EgQS7c/0.jpg)](https://www.youtube.com/watch?v=3hDC0EgQS7c "Webcam recording experiment demo")
+
+### Configuring online eye-tracking for an experiment
+[![SITE TOUR](http://img.youtube.com/vi/CXf7JDdxEj0/0.jpg)](https://www.youtube.com/watch?v=CXf7JDdxEj0 "Online eye-tracking experiment demo")
+

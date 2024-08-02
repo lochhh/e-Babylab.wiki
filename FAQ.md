@@ -17,7 +17,7 @@ In general, we recommend that you keep the file sizes as small as possible to en
 ### How do I convert videos into different formats?
 You can use [Handbrake](https://handbrake.fr/) to convert videos into different formats. 
 
-## What can I do with `label` and `code` in trial settings?
+### What can I do with `label` and `code` in trial settings?
 These are fields that you can use to store information about the [[trial|Experiment-Setup#trials]]. For example, in a 2-alternative forced choice task, you can use `label` to store the trial condition, and `code` to store information about the stimuli (e.g. "target-distractor", to indicate the target is on the left, and distractor on the right). Together with ROIs (defined using `rows` and `columns` in trial settings), you can then use these information to infer whether the response (click/touch/gaze) falls on the target or the distractor when post-processing your data.
 
 ### What is a (gaze) calibration trial?

@@ -13,5 +13,5 @@
     * [[Experimental Task|Experiment-Setup#experimental-task]]
 * [[Participant Data and Results Administration|Participant-Data-and-Result-Administration]]
 * [[File Management|File-Management]]
-* [[FAQ]]
+* [[Frequently Asked Questions|FAQ]]
 

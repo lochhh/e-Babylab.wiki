@@ -1,16 +1,17 @@
 * [Home](https://github.com/lochhh/e-Babylab/wiki)
-* [Login Page and Dashboard](https://github.com/lochhh/e-Babylab/wiki/Login-Page-and-Dashboard)
-* [Authentication and Authorisation](https://github.com/lochhh/e-Babylab/wiki/Authentication-and-Authorisation)
-* [Instrument Administration](https://github.com/lochhh/e-Babylab/wiki/Instrument-Administration)
-* [Experiment Administration](https://github.com/lochhh/e-Babylab/wiki/Experiment-Administration)
-* [Typical Experiment Run](https://github.com/lochhh/e-Babylab/wiki/Typical-Experiment-Run)
-* [Experiment Setup](https://github.com/lochhh/e-Babylab/wiki/Experiment-Setup)
-    * [General Settings](https://github.com/lochhh/e-Babylab/wiki/Experiment-Setup#general-settings)
-    * [HTML Templates](https://github.com/lochhh/e-Babylab/wiki/Experiment-Setup#html-templates)
-    * [CDI Administration](https://github.com/lochhh/e-Babylab/wiki/Experiment-Setup#cdi-administration)
-    * [Consent Form](https://github.com/lochhh/e-Babylab/wiki/Experiment-Setup#consent-form)
-    * [Participant Form](https://github.com/lochhh/e-Babylab/wiki/Experiment-Setup#participant-form)
-    * [Experimental Task](https://github.com/lochhh/e-Babylab/wiki/Experiment-Setup#experimental-task)
-* [Participant Data and Results Administration](https://github.com/lochhh/e-Babylab/wiki/Participant-Data-and-Result-Administration)
-* [File Management](https://github.com/lochhh/e-Babylab/wiki/File-Management)
+* [[Login Page and Dashboard|Login-Page-and-Dashboard]]
+* [[Authentication and Authorisation|Authentication-and-Authorisation]]
+* [[Instrument Administration|Instrument-Administration]]
+* [[Experiment Administration|Experiment-Administration]]
+* [[Typical Experiment Run|Typical-Experiment-Run]]
+* [[Experiment Setup|Experiment-Setup]]
+    * [[General Settings|Experiment-Setup#general-settings]]
+    * [[HTML Templates|Experiment-Setup#html-templates]]
+    * [[CDI Administration|Experiment-Setup#cdi-administration]]
+    * [[Consent Form|Experiment-Setup#consent-form]]
+    * [[Participant Form|Experiment-Setup#participant-form]]
+    * [[Experimental Task|Experiment-Setup#experimental-task]]
+* [[Participant Data and Results Administration|Participant-Data-and-Result-Administration]]
+* [[File Management|File-Management]]
+* [[FAQ]]
 

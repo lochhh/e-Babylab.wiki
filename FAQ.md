@@ -1,5 +1,5 @@
 ## General
-### Is it possible to change the background colour in e-Babylab? 
+### Is it possible to change the background colour in an e-Babylab experiment? 
 Yes, background colour can be changed for each inner block, using the colour picker tool or by entering the hex code. By default, the background colour is white.
 
 ### What are the supported file types in e-Babylab?
@@ -39,7 +39,7 @@ Participants' IP addresses are not stored anywhere.
 ### How do I batch-download experiment stimuli files of an e-Babylab experiment?
 On the e-Babylab admin site, you can only download _individual_ files. To _batch-download_ the stimuli files of an experiment, use this [bash script](https://gist.github.com/lochhh/f5a2cb0b9727756dd8df0ce7fca685c9). You will need to edit the path to the `experiment.json` file (downloadable via "Export Experiment") and the URL of your e-Babylab server. You will also have to [make the script executable](https://www.andrewcbancroft.com/blog/musings/make-bash-script-executable/) before you run it.
 
-### Can I mmodify the HTML templates to skip the participant page?
+### Can I modify the HTML templates to skip the participant page?
 The participant page cannot be skipped as this "creates" the participant on the database by assigning them a unique ID for linking their experiment results. What you can do is to leave the participant page empty (by removing the title of the page in the HTML template, and removing any [[participant form questions|Experiment-Setup#participant-form]]), keeping only the "Next" button. 
 
 ## Troubleshooting

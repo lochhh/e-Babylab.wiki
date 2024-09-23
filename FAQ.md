@@ -47,20 +47,20 @@ The participant page cannot be skipped as this "creates" the participant on the 
 ### Can video controls (play, pause, seek, etc.) be displayed for video stimuli in an experiment?
 Yes. You can modify the experiment page HTML template to include JavaScript code that detects new video elements as they are added and enables the HTML `video.controls` for each of these. Here is an example:
 ```javascript
-const observer = new MutationObserver(mutations => {
-  mutations.forEach(mutation => {
-    mutation.addedNodes.forEach(node => {
-      if (node.tagName === 'VIDEO') {
-        node.controls = true;
-      } else if (node.querySelectorAll) {
-        node.querySelectorAll('video').forEach(video => {
-          video.controls = true;
+    const observer = new MutationObserver(mutations => {
+        mutations.forEach(mutation => {
+            mutation.addedNodes.forEach(node => {
+                if (node.tagName === 'VIDEO') {
+                    node.controls = true;
+                } else if (node.querySelectorAll) {
+                    node.querySelectorAll('video').forEach(video => {
+                        video.controls = true;
+                    });
+                }
+            });
         });
-      }
     });
-  });
-});
-observer.observe(document.body, { childList: true, subtree: true });
+    observer.observe(document.body, { childList: true, subtree: true });
 ```
 
 ## Troubleshooting

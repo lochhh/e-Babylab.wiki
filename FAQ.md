@@ -42,6 +42,25 @@ On the e-Babylab admin site, you can only download _individual_ files. To _batch
 ### Can I modify the HTML templates to skip the participant page?
 The participant page cannot be skipped as this "creates" the participant on the database by assigning them a unique ID for linking their experiment results. What you can do is to leave the participant page empty (by removing the title of the page in the HTML template, and removing any [[participant form questions|Experiment-Setup#participant-form]]), keeping only the "Next" button. 
 
+### Can video controls (play, pause, seek, etc.) be displayed for video stimuli in an experiment?
+Yes. You can modify the experiment page HTML template to include JavaScript code that detects new video elements as they are added and enables the HTML `video.controls` for each of these. Here is an example:
+```javascript
+const observer = new MutationObserver(mutations => {
+  mutations.forEach(mutation => {
+    mutation.addedNodes.forEach(node => {
+      if (node.tagName === 'VIDEO') {
+        node.controls = true;
+      } else if (node.querySelectorAll) {
+        node.querySelectorAll('video').forEach(video => {
+          video.controls = true;
+        });
+      }
+    });
+  });
+});
+observer.observe(document.body, { childList: true, subtree: true });
+```
+
 ## Troubleshooting
 ### I am unable to access the file browser, and I get a server 500 error. What could be the issue?
 A server 500 error could be due to a corrupted file uploaded by the user (e.g. renaming file extensions directly). Please contact your system administrator to check the server logs for more information.

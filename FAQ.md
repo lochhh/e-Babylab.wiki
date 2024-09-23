@@ -1,6 +1,7 @@
 ## General
 ### Is it possible to change the background colour in an e-Babylab experiment? 
 Yes, background colour can be changed for each inner block, using the colour picker tool or by entering the hex code. By default, the background colour is white.
+<img src="https://github.com/user-attachments/assets/bee2a524-21e1-4786-87c5-bb4ab387e589" width=400px> 
 
 ### What are the supported file types in e-Babylab?
 The supported file types can be found [[here|File-Management]]. 

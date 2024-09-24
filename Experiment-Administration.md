@@ -1,7 +1,7 @@
 The experiments a user has access to (i.e. has permission to change or delete), are shown in the Experiment Admin.
 
 *Experiment Admin*
-![Experiment Admin](https://i.ibb.co/XZBPTdj/4experimentadmin.png)
+![Experiment Admin](https://github.com/user-attachments/assets/9b130c55-4934-4cb7-a2e8-2c9fbaa341f1)
 
 A normal user has access to experiments they own and those shared within the group(s) they belong to. On the other hand, a site administrator has access to all experiments on e-Babylab, and hence is shown the full list of experiments stored in the database.
 

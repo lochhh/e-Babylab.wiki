@@ -8,13 +8,7 @@ Yes, background colour can be changed for each inner block, using the colour pic
 The supported file types can be found [[here|File-Management]]. 
 
 ### What are the recommended file sizes and formats for stimuli?
-In general, we recommend that you keep the file sizes as small as possible to ensure quick loading times (i.e. minimise lag in experiments). Below are the recommended file sizes and formats for different types of stimuli:
-
-| Media Type | Format | Resolution | Bitrate | File Size | Frame Rate |
-|------------|--------|------------|---------|-----------|------------|
-| **Video**  | MP4 with H.264 codec | 720p (1280x720) or lower | 2-4 Mbps | Aim for under 10 MB per minute | 30 fps or lower |
-| **Images** | JPEG for photographs, PNG for graphics with transparency | 1280x720 pixels or lower | - | Under 200 KB per image  | - |
-| **Audio**  | MP3  | - | 128-192 kbps | Aim for under 1 MB per minute | - |
+In general, we recommend that you keep the file sizes as small as possible to ensure quick loading times (i.e. minimise lag in experiments). See [[here|File-Management]] for more details.
 
 ### How do I convert videos into different formats?
 You can use [Handbrake](https://handbrake.fr/) to convert videos into different formats. 

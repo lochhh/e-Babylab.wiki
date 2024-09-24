@@ -8,8 +8,10 @@ The experiment setup process can be broken down into six parts:
 * [Experimental Task](#experimental-task)
 
 *Experiment Wizard*
-![Experiment wizard](https://i.ibb.co/K0tRn2S/4addexperiment.png)
-> _**NOTE**:_ Fields in boldface are mandatory.
+![Experiment wizard](https://github.com/user-attachments/assets/ed77ea48-236d-4ebc-809d-b7c936cebdee)
+
+> [!NOTE] 
+> Fields in boldface are mandatory.
 
 ### General Settings
 * **``Experiment name``**
@@ -37,29 +39,31 @@ when they fail to complete an experiment within a given time or when the exit bu
 
 ### HTML Templates
 
-![Templates](https://i.ibb.co/MphyBVD/4template.png)
+![Templates](https://github.com/user-attachments/assets/ce8a2775-377f-4084-9672-688d664940a2)
 
 The "Templates" section provides a "What You See Is What You Get" (_WYSIWYG editor_) for customising the looks and text (e.g., language, instructions) of the experiment webpages, including the welcome page, browser compatibility check page, consent, participant, and CDI forms, webcam and microphone check pages, experimental task page, pause page, error page, and end pages. These fields are pre-populated with default HTML code that works as is. Alternatively, users can change the text as needed. Some elements (e.g., button labels, error messages, success messages) are not visible in the WYSIWYG editor. To change these texts, use the _source code editor_ accessed via the "<>" icon on the toolbar. 
 
 ### CDI Administration
 
-![cdi](https://i.ibb.co/9nSyHKB/4cdi.png)
+![cdi](https://github.com/user-attachments/assets/aa72e32a-af68-4871-a711-486f611f223f)
 
 The "CDI Administration" section allows users to optionally administer adaptive, short-form CDIs ([Chai et al., 2020](https://doi.org/10.1044/2020_JSLHR-20-00361); [Mayor & Mani, 2019](https://doi.org/10.3758/s13428-018-1146-0)) alongside an experimental task, or as an experiment itself (without an experimental task). Two **``Assessment types``** are available: production or comprehension. This should match the selected CDI ``Instrument``. **``Vocabulary checklist length``** determines how many CDI items will be administered. See also [Instrument Administration](https://github.com/lochhh/e-Babylab/wiki/Instrument-Administration) for how to add an Instrument. 
 
-> _**NOTE**:_ It is necessary to obtain information on the participant's age and sex in the participant form (configured in Demographic Information) as this is required to compute CDI estimates for the participant. The accepted age range must also match what is in the data files of the selected Instrument. 
+> [!IMPORTANT]
+> It is necessary to obtain information on the participant's age and sex in the participant form (configured in Demographic Information) as this is required to compute CDI estimates for the participant. The accepted age range must also match what is in the data files of the selected Instrument. 
 
 ### Consent Form
 
-![Consent form](https://i.ibb.co/wzM7WRF/4consentform.png)
+![Consent form](https://github.com/user-attachments/assets/5a04ce4d-2ac7-4fff-9c0f-3899cd60d984)
 
 The "Consent Questions" section allows users to add consent questions (**``text``**) in the consent form. These consent questions will appear on the consent form as mandatory yes-no questions, according to the order specified in the **``position``** field. There is no need to fill the **``position``** fields as these are automatically updated upon saving. To reorder the questions, users can simply drag and drop the questions without needing to manually update the **``position``** fields. The **``yes``** and **``no``** fields are the button labels in the consent form and should be updated according to the language of your experiment. 
 
-> _**NOTE**:_ Participants are only allowed to proceed with an experiment when all consent questions are responded with yeses, otherwise they will be redirected to the "Failed to obtain consent" page, which serves to provide an explanation to why they are unable to proceed with the experiment as well as the option to return to the consent form to make any changes.
+> [!IMPORTANT]
+> Participants are only allowed to proceed with an experiment when all consent questions are responded with yeses, otherwise they will be redirected to the "Failed to obtain consent" page, which serves to provide an explanation to why they are unable to proceed with the experiment as well as the option to return to the consent form to make any changes.
 
 ### Participant Form
 
-![Participant form](https://i.ibb.co/5LtT5f5/4participantform.png)
+![Participant form](https://github.com/user-attachments/assets/fc377aa8-8c48-4ea1-b793-bf083b856cd6)
 
 The "Demographic Information" section allows users to add form items to the participant form.
 * **``Text``** 
@@ -87,7 +91,7 @@ In general, experiments have lists, lists have outer-blocks, outer-blocks have i
 
 #### Lists
 
-![List](https://i.ibb.co/WgD5Dwb/4listitem.png)
+![List](https://github.com/user-attachments/assets/fd8784ba-df95-4636-938f-b2f2241026ff)
 
 Each list may represent different versions of the experiment or different conditions of a between-subjects experiment. As each experiment has its own unique URL, an added benefit of having multiple lists instead of having multiple experiments is that only a single URL needs to be sent to all participants or parents of participants and e-Babylab automates the distribution of participants among different versions of an experiment.
 * **``List name``**
@@ -97,13 +101,13 @@ experimental task. If no time limit is required, this can simply be a very large
 
 #### Outer-Blocks
 
-![Outer block](https://i.ibb.co/zFbphRt/4outerblock.png)
+![Outer block](https://github.com/user-attachments/assets/5f386369-4a92-464b-b289-8a342fa3e9b5)
 
 Outer-blocks are presented in a **fixed order** according to the **``Position``** field (automatically updated; use drag and drop to reorder). Having outer-blocks allow inner-blocks to either be ``randomised`` or presented in a fixed order, thereby increasing the flexibility in designing experimental tasks.
 
 #### Inner-Blocks
 
-![Inner block](https://i.ibb.co/LCJYxT0/4innerblock.png)
+![Inner block](https://github.com/user-attachments/assets/174bf69a-cc02-4955-830c-121e5b065d13)
 
 Inner-blocks allow users to organise different phases of an experimental task into different blocks, such as training, familiarisation, and test. 
 * **``Label``**
@@ -114,7 +118,7 @@ Inner-blocks allow users to organise different phases of an experimental task in
 
 #### Trials
 
-![Trial](https://i.ibb.co/VmP4m0g/4trial.png)
+![Trial](https://github.com/user-attachments/assets/8832a29e-4547-4cdc-bbaf-4eb53c3c4109)
 
 * **``Label``**
 * **``Code``** 

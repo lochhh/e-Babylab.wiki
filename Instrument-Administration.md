@@ -3,7 +3,7 @@ e-Babylab provides the option to administer adaptive, short-form versions of the
 The CDI instruments a user has access to (i.e., has permission to change or delete), are shown in the Instrument Admin.
 
 *Instrument Admin*
-![Instrument Admin](https://i.ibb.co/nrY6pWC/3instrumentadmin.png)
+![Instrument Admin](https://github.com/user-attachments/assets/ba265860-ffec-4c41-8e4e-d78857c012fe)
 
 To add an Instrument, a user will need to:
 1. download the R script provided
@@ -13,4 +13,4 @@ To add an Instrument, a user will need to:
 5. specify the location for each file in the Add Instrument form
 
 *Add Instrument Form*
-![Add Instrument form](https://i.ibb.co/c2wTSDY/3addinstrument.png)
+![Add Instrument form](https://github.com/user-attachments/assets/3cee9f00-117f-4d74-9c79-9924205571bd)

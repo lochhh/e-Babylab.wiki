@@ -25,8 +25,8 @@ Since validation is only performed using a single point at the end of a calibrat
 ### Does e-Babylab support response-contingent designs?
 At the moment, there is no option for creating response-contingent designs (e.g., conditionally move to/skip certain trials/blocks based on the participant's response in the current trial). For this, you may want to check out [jsPsych](https://www.jspsych.org/latest/overview/timeline/#conditional-timelines) or [Gorilla](https://support.gorilla.sc/support/tools/experiment-builder/tree-nodes#overview).
 
-### What devices are e-Babylab experiments compatible with?
-e-Babylab experiments are compatible with all Android devices as well as desktop and laptop computers running Windows, macOS, or Linux. laptop. 
+### What devices/browsers are e-Babylab experiments compatible with?
+e-Babylab experiments are compatible with Google Chrome or Mozilla Firefox on all Android devices as well as desktop and laptop computers running Windows, macOS, or Linux. 
 Currently, media recording features (requiring webcam and/or microphone) are not supported on iOS devices (iPhone, iPad). However, experiments that only require touch or click responses can still run on these devices.
 
 ### Does e-Babylab store participants' IP addresses?

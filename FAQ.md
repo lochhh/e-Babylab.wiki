@@ -27,7 +27,7 @@ At the moment, there is no option for creating response-contingent designs (e.g.
 
 ### What devices/browsers are e-Babylab experiments compatible with?
 e-Babylab experiments are compatible with Google Chrome or Mozilla Firefox on all Android devices as well as desktop and laptop computers running Windows, macOS, or Linux. 
-Currently, media recording features (requiring webcam and/or microphone) are not supported on iOS devices (iPhone, iPad). However, experiments that only require touch or click responses can still run on these devices.
+Currently, media recording features (requiring webcam and/or microphone) are not supported on iOS devices (iPhone, iPad). However, experiments that only require touch or click responses can still run on these devices, as long as a user response (touch or click) is required in each trial. This means that the trials need to be configured to have long `max duration` and users must provide a response within this defined `max_duration`, for the experiments to run. 
 
 ### Does e-Babylab store participants' IP addresses?
 Participants' IP addresses are not stored anywhere.
